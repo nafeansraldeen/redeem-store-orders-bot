@@ -49,4 +49,3 @@ bot.on("polling_error", (error) => {
 app.listen(PORT, "0.0.0.0", () => {
   console.log(`REDEEM STORE Bot running on port ${PORT}`);
 });
-
